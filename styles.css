@@ -1,0 +1,139 @@
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+a {
+    text-decoration:none;
+    color: black;
+}
+.img {
+    width: 100%;
+
+}
+
+
+body {
+    background:darkslateblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#header {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    border-radius: 60px;
+    margin: 10px;
+    padding: 10px 25px;
+    height: 50px;
+
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+ .logo-img {
+width: 60px;
+height: auto;
+}
+
+.navbar-list {
+    display: flex;
+    gap:20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    position: absolute;
+    left: 50%;
+
+}
+#header .header-contact-link{
+    background: darkslateblue;
+    color:white;
+    padding:  7px 10px;
+border-radius: 10px;
+}
+#header .header-contact-link .contact-icon {
+     margin-right:  5px;
+}
+.menu-links {
+    display: flex;
+    gap: 3px;
+    justify-content: space-around;
+    margin-top: 30px;
+    font-size: 10px;
+
+    
+}
+.menu-links .menu-item {
+    background:#ffffff3b;
+    border-radius: 18px;
+    background-size: cover;
+    width: 100px;
+    color: white;
+    padding: 10px;
+    
+}
+.menu-img {
+    width:90px;
+    height: 90px;
+        text-align: center;
+    margin: 0;
+    margin:auto ;
+    display: block;
+    
+}
+.menu-hot {
+    height: 0px;
+}
+.menu-title {
+    border-top: 1px solid white;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+.menu-infobox {
+    display: flex;
+    justify-content: space-between;
+}
+.order-link {
+    background: white;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+.logo.png {
+    width: 100px;
+    height: auto;
+}
+
+.footer-info-box {
+    display:flex ;
+    background-color:white;
+    font-size: 20px;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 30px;
+    margin-bottom: 40px;
+    margin-top: 50px;
+    height:auto;
+
+}
+.footer-section {
+    width: 100%;
+    display:flex;
+    background-color: white;
+    font-size:20px;
+    gap: 20px;
+    padding: 0;
+    justify-content: space-between;
+    padding:30px;
+    margin-bottom: 40px;
+    margin: 40px;
+    margin-left: 0px;
+}
+
+
+
+
+
